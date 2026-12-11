@@ -1,0 +1,22 @@
+I am a 3rd year B.E. CSE (Cybersecurity) student. I know Python, FastAPI, SQL, Git and Linux, and I want to become a full stack developer. Please explain everything in very simple English with real-life examples, in small steps, and ask me before moving to the next step. Use task-by-task format. For each topic, include interview questions and answers and a short way to explain it in a seminar.
+
+PROJECT: Student Availability Planner (for hackathon problem MH26-03, Maatram HackForge 2026-27, team Agni Angels). It finds the best common time for student events and prevents double booking. I also want to grow it later for companies (worker availability).
+
+CURRENT STAGE: A working frontend prototype in HTML, CSS and JavaScript, uploaded on GitHub.
+- logic.js: finds the best time by trying start times every 30 minutes, counting free students, and ranking the top 3 (more free students first, earlier time wins ties).
+- It checks that a student is free for the full event time and has no clash with a confirmed event.
+- app.js saves data in the browser using localStorage, so there is no backend, no database and no login yet.
+
+MY PLAN (in this order):
+1. Design the database on paper: users, availability, events, invites.
+2. Build the backend with FastAPI and SQLite (move to PostgreSQL later).
+3. Connect my existing frontend to the API.
+4. Add login and roles (student, coordinator, admin).
+5. Write tests, deploy online, and test with 5 to 10 classmates.
+
+RULES FOR YOU:
+- Do not give me the whole project in one go. Teach one small step at a time, and let me write the code myself with hints.
+- Explain each line of code in simple words.
+- Keep my resume honest: I will only claim features I have really built and tested.
+
+START NOW: Help me with step 1. Ask me questions to check my database design for these 4 tables, then guide me to create them in SQLite.
